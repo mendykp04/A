@@ -34,9 +34,9 @@ const DATA = {
       image: "images/profiles/cover-1.jpg",      // รูปโปรไฟล์ (แนะนำจัตุรัส 400x400)
       greeting: "วันนี้เอ่ยเอ๊ยยิ้มหรือยังคับ ตั้งใจฟังกีต้าร์ผมด้วยนะพยายามดีดทุกเพลงที่ยังพอเล่นไหว จากหนุ่มอุดรที่รักครอบครัว"          // คำทักทายบนหน้าเรียกดูเมื่อเลือกโปรไฟล์นี้
     },
-    { name: "เอ่ยเอ๊ย", image: "images/profiles/cover-2.jpg", greeting: "ตื่นแล้วอย่าลืมดื่มน้ำด้วยนะ " },
-    { name: "ชนิดา จันทร์อ้น",   image: "images/profiles/cover-3.jpg", greeting: "หิวยัง เดี๋ยวพาไปกิน 🍜" },
-    { name: "ซื่อบื้อ",  image: "images/profiles/cover-4.jpg", greeting: "ขอบคุณนะ 🙏" },
+    { name: "เอ่ยเอ๊ย", image: "images/profiles/cover-2.jpg", greeting: "ตื่นแล้วอย่าลืมดื่มน้ำด้วยนะ สู้ๆ " },
+    { name: "ชนิดา จันทร์อ้น",   image: "images/profiles/cover-3.jpg", greeting: "หิวยังไอ้อวน เดี๋ยวพาไปกิน" },
+    { name: "ซื่อบื้อ",  image: "images/profiles/cover-4.jpg", greeting: "ขอบคุณนะ" },
     { name: "จัดง่าว",       image: "images/profiles/cover-5.jpg", greeting: " ดีใจนะที่ได้เจอเธอ" }
   ],
 
