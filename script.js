@@ -1,5 +1,5 @@
 /* =========================================================
-   APINYAFLIX — script.js
+   AAFLIX — script.js
    เว็บหน้าเดียว (single page): สลับแสดง/ซ่อน section แทนการเปลี่ยนหน้า
    ข้อมูลทั้งหมดอ่านจากตัวแปร DATA ใน data.js
    ทุกข้อความจาก data ใส่ผ่าน textContent เสมอ (ไม่ใช้ innerHTML) จึงปลอดภัย
@@ -100,7 +100,7 @@ const dom = {
    - ไฟล์ไม่มี/เล่นไม่ได้ → ข้ามเงียบๆ
    - iPhone ปรับ audio.volume ไม่ได้ จึงใช้ Web Audio (GainNode) ทำ fade แทน
    ========================================================= */
-const MUTE_KEY = 'apinyaflix-muted';
+const MUTE_KEY = 'aaflix-muted';
 
 const Player = (function () {
   const audio = new Audio();
@@ -936,7 +936,7 @@ function init() {
   DATA.profiles = DATA.profiles || [];
   DATA.categories = DATA.categories || [];
 
-  document.title = DATA.siteName || 'APINYAFLIX';
+  document.title = DATA.siteName || 'AAFLIX';
   document.querySelectorAll('[data-site-name]').forEach((n) => { n.textContent = DATA.siteName || ''; });
   dom.introLogo.textContent = DATA.siteName || '';
   dom.manageMsg.textContent = DATA.manageProfilesMessage || '';
